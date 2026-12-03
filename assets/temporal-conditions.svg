@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" stroke="#00796b" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+  <title>Temporal Conditions — calendar and clock</title>
+  <path d="M104 230H24a16 16 0 0 1-16-16V50a16 16 0 0 1 16-16h144a16 16 0 0 1 16 16v44M8 78h176M48 8v42M144 8v42"/>
+  <circle cx="184" cy="184" r="64"/>
+  <path d="M184 152v32l24 16"/>
+</svg>

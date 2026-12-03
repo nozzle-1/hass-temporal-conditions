@@ -1,5 +1,7 @@
 # Temporal Conditions
 
+<img src="custom_components/temporal_conditions/brand/icon.png" alt="Temporal Conditions calendar and clock icon" width="64" height="64">
+
 Additional temporal conditions for Home Assistant automations and scripts, with
 native graphical configuration. No entities, helpers, calendars, network access,
 runtime dependencies, polling, or scheduled tasks are needed.
@@ -144,6 +146,14 @@ someone to be home. Each automation keeps its own date settings.
 This repository is prepared for custom-repository installation. It is not claimed
 to be listed in HACS's default catalog. Public catalog submission and the Home
 Assistant Brands submission are separate publishing steps.
+
+## Integration icon
+
+The integration includes its own calendar-and-clock icon, with light and dark
+variants and high-resolution images. Home Assistant 2026.3 and newer load these
+images directly from the integration's `brand` folder; no catalog registration is
+needed. After updating the integration, restart Home Assistant and refresh the
+browser or reopen the companion app if the old placeholder is still visible.
 
 ## Graphical configuration
 
