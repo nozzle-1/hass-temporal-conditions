@@ -1,9 +1,9 @@
 {
-  "title": "Temporal Conditions",
+  "title": "Temporelle",
   "config": {
     "step": {
       "user": {
-        "title": "Temporal Conditions",
+        "title": "Conditions temporelles",
         "description": "Activer huit conditions temporelles dans les éditeurs d’automatisations et de scripts. Aucune entité ni configuration globale supplémentaire."
       }
     },
