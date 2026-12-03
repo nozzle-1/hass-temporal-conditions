@@ -1,0 +1,28 @@
+[project]
+name = "hass-temporal-conditions"
+version = "1.0.0"
+description = "Additional temporal conditions for Home Assistant automations and scripts"
+requires-python = ">=3.14.2"
+license = "MIT"
+
+[dependency-groups]
+dev = [
+  "pytest-homeassistant-custom-component==0.13.318",
+  "ruff==0.17.6",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "--strict-markers --cov=custom_components.temporal_conditions --cov-branch --cov-report=term-missing"
+
+[tool.coverage.run]
+source = ["custom_components/temporal_conditions"]
+
+[tool.ruff]
+target-version = "py314"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

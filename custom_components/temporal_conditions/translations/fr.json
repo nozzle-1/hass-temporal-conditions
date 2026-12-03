@@ -1,0 +1,171 @@
+{
+  "title": "Temporal Conditions",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Temporal Conditions",
+        "description": "Activer huit conditions temporelles dans les éditeurs d’automatisations et de scripts. Aucune entité ni configuration globale supplémentaire."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Une seule instance est autorisée.",
+      "already_configured": "Déjà configuré.",
+      "already_in_progress": "Une configuration est déjà en cours."
+    }
+  },
+  "conditions": {
+    "between_dates": {
+      "name": "Entre deux dates",
+      "description": "Vérifier une plage de dates inclusive, avec répétition annuelle facultative.",
+      "fields": {
+        "start_date": {
+          "name": "Date de début",
+          "description": "Premier jour inclus."
+        },
+        "end_date": {
+          "name": "Date de fin",
+          "description": "Dernier jour inclus ; peut précéder le début uniquement en mode annuel."
+        },
+        "annual": {
+          "name": "Répéter chaque année",
+          "description": "Comparer uniquement le mois et le jour ; une période annuelle peut traverser le Nouvel An."
+        }
+      }
+    },
+    "before_date": {
+      "name": "Avant une date",
+      "description": "Vérifier si la date actuelle précède une date.",
+      "fields": {
+        "date": {
+          "name": "Date",
+          "description": "Date calendaire à comparer à la date actuelle."
+        },
+        "annual": {
+          "name": "Répéter chaque année",
+          "description": "Comparer uniquement le mois et le jour ; une période annuelle peut traverser le Nouvel An."
+        },
+        "inclusive": {
+          "name": "Inclure la date sélectionnée",
+          "description": "Accepter également la date sélectionnée elle-même."
+        }
+      }
+    },
+    "after_date": {
+      "name": "Après une date",
+      "description": "Vérifier si la date actuelle suit une date.",
+      "fields": {
+        "date": {
+          "name": "Date",
+          "description": "Date calendaire à comparer à la date actuelle."
+        },
+        "annual": {
+          "name": "Répéter chaque année",
+          "description": "Comparer uniquement le mois et le jour ; une période annuelle peut traverser le Nouvel An."
+        },
+        "inclusive": {
+          "name": "Inclure la date sélectionnée",
+          "description": "Accepter également la date sélectionnée elle-même."
+        }
+      }
+    },
+    "is_month": {
+      "name": "Mois de l’année",
+      "description": "Vérifier si le mois actuel est sélectionné.",
+      "fields": {
+        "months": {
+          "name": "Mois",
+          "description": "Sélectionner un ou plusieurs mois."
+        }
+      }
+    },
+    "is_season": {
+      "name": "Saison",
+      "description": "Vérifier les saisons météorologiques dans l’hémisphère choisi.",
+      "fields": {
+        "seasons": {
+          "name": "Saisons",
+          "description": "Sélectionner une ou plusieurs saisons météorologiques."
+        },
+        "hemisphere": {
+          "name": "Hémisphère",
+          "description": "Le mode automatique utilise la latitude de Home Assistant ; zéro correspond au Nord."
+        }
+      }
+    },
+    "is_week": {
+      "name": "Semaine de l’année",
+      "description": "Vérifier le numéro de semaine ISO 8601 actuel.",
+      "fields": {
+        "weeks": {
+          "name": "Semaines ISO",
+          "description": "Sélectionner un ou plusieurs numéros de semaine, de 1 à 53."
+        }
+      }
+    },
+    "is_day_of_month": {
+      "name": "Jour du mois",
+      "description": "Vérifier les jours sélectionnés ou le dernier jour réel du mois.",
+      "fields": {
+        "days": {
+          "name": "Jours",
+          "description": "Sélectionner des jours de 1 à 31, ou activer le dernier jour."
+        },
+        "include_last_day": {
+          "name": "Inclure le dernier jour",
+          "description": "Accepter également le dernier jour réel, y compris en février bissextile."
+        }
+      }
+    },
+    "recurring_period": {
+      "name": "Période récurrente",
+      "description": "Vérifier les jours actifs au début de chaque cycle calendaire récurrent.",
+      "fields": {
+        "anchor_date": {
+          "name": "Date de référence",
+          "description": "Premier jour actif du premier cycle ; les dates antérieures sont exclues."
+        },
+        "cycle_days": {
+          "name": "Durée du cycle",
+          "description": "Nombre entier strictement positif de jours calendaires dans un cycle complet."
+        },
+        "active_days": {
+          "name": "Durée active",
+          "description": "Nombre entier strictement positif de jours actifs, inférieur ou égal au cycle."
+        }
+      }
+    }
+  },
+  "selector": {
+    "months": {
+      "options": {
+        "1": "Janvier",
+        "2": "Février",
+        "3": "Mars",
+        "4": "Avril",
+        "5": "Mai",
+        "6": "Juin",
+        "7": "Juillet",
+        "8": "Août",
+        "9": "Septembre",
+        "10": "Octobre",
+        "11": "Novembre",
+        "12": "Décembre"
+      }
+    },
+    "seasons": {
+      "options": {
+        "spring": "Printemps",
+        "summer": "Été",
+        "autumn": "Automne",
+        "winter": "Hiver"
+      }
+    },
+    "hemisphere": {
+      "options": {
+        "auto": "Automatique",
+        "north": "Nord",
+        "south": "Sud"
+      }
+    }
+  }
+}

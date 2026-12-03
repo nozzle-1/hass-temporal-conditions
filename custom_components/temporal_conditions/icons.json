@@ -1,0 +1,28 @@
+{
+  "conditions": {
+    "between_dates": {
+      "condition": "mdi:calendar-range"
+    },
+    "before_date": {
+      "condition": "mdi:calendar-arrow-left"
+    },
+    "after_date": {
+      "condition": "mdi:calendar-arrow-right"
+    },
+    "is_month": {
+      "condition": "mdi:calendar-month"
+    },
+    "is_season": {
+      "condition": "mdi:weather-partly-cloudy"
+    },
+    "is_week": {
+      "condition": "mdi:calendar-week"
+    },
+    "is_day_of_month": {
+      "condition": "mdi:calendar-today"
+    },
+    "recurring_period": {
+      "condition": "mdi:calendar-sync"
+    }
+  }
+}

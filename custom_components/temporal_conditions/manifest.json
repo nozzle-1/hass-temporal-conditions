@@ -1,0 +1,13 @@
+{
+  "domain": "temporal_conditions",
+  "name": "Temporal Conditions",
+  "codeowners": ["@nozzle-1"],
+  "config_flow": true,
+  "documentation": "https://github.com/nozzle-1/hass-temporal-conditions",
+  "integration_type": "helper",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/nozzle-1/hass-temporal-conditions/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "1.0.0"
+}

@@ -1,0 +1,195 @@
+between_dates:
+  fields:
+    start_date:
+      selector:
+        date: {}
+      required: true
+    end_date:
+      selector:
+        date: {}
+      required: true
+    annual: &id001
+      selector:
+        boolean: {}
+      default: false
+before_date:
+  fields: &id002
+    date:
+      selector:
+        date: {}
+      required: true
+    annual: *id001
+    inclusive:
+      selector:
+        boolean: {}
+      default: false
+after_date:
+  fields: *id002
+is_month:
+  fields:
+    months:
+      selector:
+        select:
+          options:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+          - '5'
+          - '6'
+          - '7'
+          - '8'
+          - '9'
+          - '10'
+          - '11'
+          - '12'
+          multiple: true
+          translation_key: months
+      required: true
+is_season:
+  fields:
+    seasons:
+      selector:
+        select:
+          options:
+          - spring
+          - summer
+          - autumn
+          - winter
+          multiple: true
+          translation_key: seasons
+      required: true
+    hemisphere:
+      selector:
+        select:
+          options:
+          - auto
+          - north
+          - south
+          multiple: false
+          translation_key: hemisphere
+      default: auto
+is_week:
+  fields:
+    weeks:
+      selector:
+        select:
+          options:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+          - '5'
+          - '6'
+          - '7'
+          - '8'
+          - '9'
+          - '10'
+          - '11'
+          - '12'
+          - '13'
+          - '14'
+          - '15'
+          - '16'
+          - '17'
+          - '18'
+          - '19'
+          - '20'
+          - '21'
+          - '22'
+          - '23'
+          - '24'
+          - '25'
+          - '26'
+          - '27'
+          - '28'
+          - '29'
+          - '30'
+          - '31'
+          - '32'
+          - '33'
+          - '34'
+          - '35'
+          - '36'
+          - '37'
+          - '38'
+          - '39'
+          - '40'
+          - '41'
+          - '42'
+          - '43'
+          - '44'
+          - '45'
+          - '46'
+          - '47'
+          - '48'
+          - '49'
+          - '50'
+          - '51'
+          - '52'
+          - '53'
+          multiple: true
+      required: true
+is_day_of_month:
+  fields:
+    days:
+      selector:
+        select:
+          options:
+          - '1'
+          - '2'
+          - '3'
+          - '4'
+          - '5'
+          - '6'
+          - '7'
+          - '8'
+          - '9'
+          - '10'
+          - '11'
+          - '12'
+          - '13'
+          - '14'
+          - '15'
+          - '16'
+          - '17'
+          - '18'
+          - '19'
+          - '20'
+          - '21'
+          - '22'
+          - '23'
+          - '24'
+          - '25'
+          - '26'
+          - '27'
+          - '28'
+          - '29'
+          - '30'
+          - '31'
+          multiple: true
+      default: []
+    include_last_day:
+      selector:
+        boolean: {}
+      default: false
+recurring_period:
+  fields:
+    anchor_date:
+      selector:
+        date: {}
+      required: true
+    cycle_days:
+      selector:
+        number:
+          min: 1
+          step: 1
+          mode: box
+      required: true
+    active_days:
+      selector:
+        number:
+          min: 1
+          step: 1
+          mode: box
+      required: true

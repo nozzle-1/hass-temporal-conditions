@@ -1,0 +1,171 @@
+{
+  "title": "Temporal Conditions",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Temporal Conditions",
+        "description": "Enable eight temporal conditions in the automation and script editors. No entities or global settings are created."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Only one instance is allowed.",
+      "already_configured": "Already configured.",
+      "already_in_progress": "Configuration is already in progress."
+    }
+  },
+  "conditions": {
+    "between_dates": {
+      "name": "Between dates",
+      "description": "Check an inclusive date interval, optionally repeated annually.",
+      "fields": {
+        "start_date": {
+          "name": "Start date",
+          "description": "First included day."
+        },
+        "end_date": {
+          "name": "End date",
+          "description": "Last included day; may precede the start only in annual mode."
+        },
+        "annual": {
+          "name": "Repeat annually",
+          "description": "Compare month and day only; annual intervals may cross New Year."
+        }
+      }
+    },
+    "before_date": {
+      "name": "Before date",
+      "description": "Check whether today precedes a date.",
+      "fields": {
+        "date": {
+          "name": "Date",
+          "description": "Calendar date to compare with today."
+        },
+        "annual": {
+          "name": "Repeat annually",
+          "description": "Compare month and day only; annual intervals may cross New Year."
+        },
+        "inclusive": {
+          "name": "Include selected date",
+          "description": "Also match the selected date itself."
+        }
+      }
+    },
+    "after_date": {
+      "name": "After date",
+      "description": "Check whether today follows a date.",
+      "fields": {
+        "date": {
+          "name": "Date",
+          "description": "Calendar date to compare with today."
+        },
+        "annual": {
+          "name": "Repeat annually",
+          "description": "Compare month and day only; annual intervals may cross New Year."
+        },
+        "inclusive": {
+          "name": "Include selected date",
+          "description": "Also match the selected date itself."
+        }
+      }
+    },
+    "is_month": {
+      "name": "Month of the year",
+      "description": "Check whether the current month is selected.",
+      "fields": {
+        "months": {
+          "name": "Months",
+          "description": "Select one or more months."
+        }
+      }
+    },
+    "is_season": {
+      "name": "Season",
+      "description": "Check meteorological seasons in the selected hemisphere.",
+      "fields": {
+        "seasons": {
+          "name": "Seasons",
+          "description": "Select one or more meteorological seasons."
+        },
+        "hemisphere": {
+          "name": "Hemisphere",
+          "description": "Automatic uses Home Assistant latitude; zero means north."
+        }
+      }
+    },
+    "is_week": {
+      "name": "Week of the year",
+      "description": "Check the current ISO 8601 week number.",
+      "fields": {
+        "weeks": {
+          "name": "ISO weeks",
+          "description": "Select one or more week numbers, from 1 to 53."
+        }
+      }
+    },
+    "is_day_of_month": {
+      "name": "Day of the month",
+      "description": "Check selected days or the actual last day of the month.",
+      "fields": {
+        "days": {
+          "name": "Days",
+          "description": "Select days from 1 to 31, or enable the last day option."
+        },
+        "include_last_day": {
+          "name": "Include last day",
+          "description": "Also match the actual last day, including leap-year February."
+        }
+      }
+    },
+    "recurring_period": {
+      "name": "Recurring period",
+      "description": "Check active days at the start of each repeating calendar cycle.",
+      "fields": {
+        "anchor_date": {
+          "name": "Anchor date",
+          "description": "First active day of the first cycle; earlier dates never match."
+        },
+        "cycle_days": {
+          "name": "Cycle length",
+          "description": "Positive number of calendar days in a complete cycle."
+        },
+        "active_days": {
+          "name": "Active duration",
+          "description": "Positive number of active days; must not exceed the cycle length."
+        }
+      }
+    }
+  },
+  "selector": {
+    "months": {
+      "options": {
+        "1": "January",
+        "2": "February",
+        "3": "March",
+        "4": "April",
+        "5": "May",
+        "6": "June",
+        "7": "July",
+        "8": "August",
+        "9": "September",
+        "10": "October",
+        "11": "November",
+        "12": "December"
+      }
+    },
+    "seasons": {
+      "options": {
+        "spring": "Spring",
+        "summer": "Summer",
+        "autumn": "Autumn",
+        "winter": "Winter"
+      }
+    },
+    "hemisphere": {
+      "options": {
+        "auto": "Automatic",
+        "north": "North",
+        "south": "South"
+      }
+    }
+  }
+}
